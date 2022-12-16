@@ -2,7 +2,7 @@
 
 You may find the following video useful:
 
-[![Thumbnail for "Git, GitHub, & GitHub Desktop for beginners" by Coder Coder](https://user-images.githubusercontent.com/75234613/208066031-e661a003-5627-4d4b-9445-51bba47a3cb4.jpg](https://youtu.be/8Dd7KRpKeaE "Git, GitHub, & GitHub Desktop for beginners")
+[![](https://user-images.githubusercontent.com/75234613/208066031-e661a003-5627-4d4b-9445-51bba47a3cb4.jpg)](https://youtu.be/8Dd7KRpKeaE "")
 
 Essentially, Git is a version control software (VCS) and GitHub is a website that allows us to host our code online.
 
