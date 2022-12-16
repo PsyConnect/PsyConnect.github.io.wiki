@@ -2,7 +2,7 @@
 
 You may find the following video useful:
 
-[![Thumbnail for "Git, GitHub, & GitHub Desktop for beginners" by Coder Coder](/assets/images/git-tutorial.jpg)](https://youtu.be/8Dd7KRpKeaE "Git, GitHub, & GitHub Desktop for beginners")
+[![Thumbnail for "Git, GitHub, & GitHub Desktop for beginners" by Coder Coder](https://user-images.githubusercontent.com/75234613/208066031-e661a003-5627-4d4b-9445-51bba47a3cb4.jpg](https://youtu.be/8Dd7KRpKeaE "Git, GitHub, & GitHub Desktop for beginners")
 
 Essentially, Git is a version control software (VCS) and GitHub is a website that allows us to host our code online.
 
@@ -24,7 +24,7 @@ You may refer to [Scoop documentation](https://scoop.sh/).
 
 1. Open Windows Powershell by typing in the search bar:
 
-![Screenshot of search bar](/assets/images/powershell-screenshot.png)
+![Screenshot of search bar](https://user-images.githubusercontent.com/75234613/208066069-f324e2a2-e0c8-4b36-8c13-893a5c60729a.png)
 
 2. Copy and paste the following code into the command-line (this is optional if you are not running a remote script for the first time):
 
@@ -34,7 +34,7 @@ Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 
 3. You may receive a prompt alerting you to the change in execution policy, answer yes to this with Y:
 
-![Screenshot of execution policy change](/assets/images/execution-policy-change.png)
+![Screenshot of execution policy change](https://user-images.githubusercontent.com/75234613/208066009-82519235-1f51-4700-ba56-65bb21e578e6.png)
 
 4. Copy and paste the following code into the command-line:
 
@@ -44,11 +44,11 @@ irm get.scoop.sh | iex
 
 5. Wait for scoop to install
 
-![Screenshot of scoop installation](../assets/images/scoop-install-success.png)
+![Screenshot of scoop installation](https://user-images.githubusercontent.com/75234613/208066085-8a0f0a74-21ff-40fc-8a31-cc79c741b68f.png)
 
 For the following software, you may use [scoop's search function](https://scoop.sh/) to search for the relevant installation commands (in the event that commands listed here are outdated).
 
-![Screenshot of scoop search](../assets/images/scoop-go-search.png)
+![Screenshot of scoop search](https://user-images.githubusercontent.com/75234613/208066081-ea26703d-1f6e-4160-87b2-aaa4ae893a0d.png)
 
 ## Homebrew for MacOS
 
@@ -56,7 +56,7 @@ You may refer to the [Homebrew documentation](https://brew.sh/).
 
 For the following software, you may use [homebrew's package browser](https://formulae.brew.sh/) to search for the relevant installation commands (in the event that commands listed here are outdated).
 
-![Screenshot of homebrew search](../assets/images/homebrew-search-go.png)
+![Screenshot of homebrew search](https://user-images.githubusercontent.com/75234613/208066035-784ff72a-09ea-4337-b59f-f5d5d2a86e85.png)
 
 ## Git
 
@@ -118,7 +118,7 @@ hugo version
 
 Ensure that your version of hugo includes `+extended` after its hash:
 
-![Screenshot of hugo-extended hash](../assets/images/hugo-extended-example.png)
+![Screenshot of hugo-extended hash](https://user-images.githubusercontent.com/75234613/208066039-0a7efd1c-8e40-455e-8894-940f8be47bbd.png)
 
 ## Nodejs
 
@@ -148,7 +148,7 @@ For Windows scoop users, simply input the following in powershell:
 scoop list
 ```
 
-![Screenshot of scoop list](../assets/images/scoop-list.png)
+![Screenshot of scoop list](https://user-images.githubusercontent.com/75234613/208066093-e9ba998e-e549-4c1a-a542-9b335bf67511.png)
 
 For MacOS homebrew users, simply input the following into the macOS terminal:
 
@@ -190,15 +190,15 @@ The belowmentioned steps will guide you in forking our website's repository to y
 
 1. Navigate to our website's repository and click on the `Fork` button in the top right.
 
-![Highlighted fork button](../assets/images/fork-1.png)
+![Highlighted fork button](https://user-images.githubusercontent.com/75234613/208066017-1b43fa16-cc4f-4f35-8edb-6d3fc3eb02d4.png)
 
 2. Click on the green `Create fork` button on this window.
 
-![Creating a fork](../assets/images/fork-2.png)
+![Creating a fork](https://user-images.githubusercontent.com/75234613/208066024-8c058af2-c097-414e-80b4-324b570208f1.png)
 
 3. You should now see your forked copy of the repository at `your-username/PsyConnect.github.io` forked from `PsyConnect/PsyConnect.github.io`.
 
-![Forked repository](../assets/images/fork-3.png)
+![Forked repository](https://user-images.githubusercontent.com/75234613/208066029-9046ec6f-11ee-4449-81a5-48d5dcafbdb8.png)
 
 Congratulations! You now have your own online copy of the repository. But what if you (1) want to edit your code offline, (2) don't have an internet connection or (3) want to make multiple changes to different files?
 
@@ -213,11 +213,11 @@ Feel free to refer to the [GitHub Docs](https://docs.github.com/en/get-started/q
 1. Open up GitHub Desktop and log in to your account. You may wish to refer to `2:48` in the [first video we mentioned](https://youtu.be/8Dd7KRpKeaE?t=168) to guide you through set up.
 2. Go to `File` and click `Clone repository`.
 
-![Screenshot of clone repository](../assets/images/cloning-1.png)
+![Screenshot of clone repository](https://user-images.githubusercontent.com/75234613/208065976-1a90ccff-7198-4f62-bd25-cd2a14692808.png)
 
 3. Choose the forked repository `your-username/PsyConnect.github.io` and choose where you wish to save it in your computer under `Local path`.
 
-![Screenshot of choosing repository to clone](../assets/images/cloning-2.png)
+![Screenshot of choosing repository to clone](https://user-images.githubusercontent.com/75234613/208065981-37aed904-ac93-4f98-83bb-71954c834de6.png)
 
 # Our Workflow
 
