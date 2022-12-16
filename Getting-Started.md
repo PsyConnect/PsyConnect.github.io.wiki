@@ -1,6 +1,4 @@
-# Getting Started
-
-## Setting up GitHub
+# Setting up GitHub
 
 You may find the following video useful:
 
@@ -8,19 +6,19 @@ You may find the following video useful:
 
 Essentially, Git is a version control software (VCS) and GitHub is a website that allows us to host our code online.
 
-### Github Account
+## Github Account
 
 This account is required for you to collaborate and interact with our codebase. As all profiles and commits are **public**, we highly suggest choosing a professional handle and one that allows reviewers to clearly identify you.
 
 You may also refer to [GitHub's exisiting guides and documentation](https://docs.github.com/en).
 
-## Installing Prerequisite Software
+# Installing Prerequisite Software
 
 You do not need to install both [Scoop](#scoop-for-windows) and [Homebrew](#homebrew-for-macos). Choose the relevant package manager for the operating system you are working on (Windows or MacOS).
 
 > ❗ Make sure you install a package manager before the rest of the software to prevent unnecessary headaches.
 
-### Scoop for Windows
+## Scoop for Windows
 
 You may refer to [Scoop documentation](https://scoop.sh/).
 
@@ -52,7 +50,7 @@ For the following software, you may use [scoop's search function](https://scoop.
 
 ![Screenshot of scoop search](../assets/images/scoop-go-search.png)
 
-### Homebrew for MacOS
+## Homebrew for MacOS
 
 You may refer to the [Homebrew documentation](https://brew.sh/).
 
@@ -60,7 +58,7 @@ For the following software, you may use [homebrew's package browser](https://for
 
 ![Screenshot of homebrew search](../assets/images/homebrew-search-go.png)
 
-### Git
+## Git
 
 [Git](https://git-scm.com/) is our VCS of choice.
 
@@ -76,7 +74,7 @@ For MacOS homebrew users, simply input the following into the macOS terminal:
 brew install git
 ```
 
-### Go
+## Go
 
 A dependency for Hugo-extended.
 
@@ -94,7 +92,7 @@ For MacOS homebrew users, simply input the following into the macOS terminal:
 brew install go
 ```
 
-### Hugo-extended
+## Hugo-extended
 
 This is the framework used for our website, without which you cannot render your webpage locally.
 
@@ -122,7 +120,7 @@ Ensure that your version of hugo includes `+extended` after its hash:
 
 ![Screenshot of hugo-extended hash](../assets/images/hugo-extended-example.png)
 
-### Nodejs
+## Nodejs
 
 May be required for building the server on your local computer.
 
@@ -140,7 +138,7 @@ For MacOS homebrew users, simply input the following into the macOS terminal:
 brew install node
 ```
 
-### Confirm all packages are successfully installed
+## Confirm all packages are successfully installed
 
 Use the `list` function for both package managers to identify all the software you have currently installed.
 
@@ -158,7 +156,7 @@ For MacOS homebrew users, simply input the following into the macOS terminal:
 brew list
 ```
 
-### Code Editors
+## Code Editors
 
 This refers to software that allow you to edit code, usually with syntax highlighting.
 
@@ -174,9 +172,9 @@ As our repositiory is hosted on GitHub, [GitHub Desktop](https://desktop.github.
 
 Other GUIs such as [Sourcetree](https://www.sourcetreeapp.com/) may require additional user accounts to be created.
 
-## Forking the Repository
+# Forking the Repository
 
-### What is Forking?
+## What is Forking?
 
 From the [GitHub Docs](https://docs.github.com/en/get-started/quickstart/fork-a-repo#about-forks):
 
@@ -188,7 +186,7 @@ The belowmentioned steps will guide you in forking our website's repository to y
 
 > ❗ You should have created and logged in to your GitHub account at this stage.
 
-### Steps to Fork the Website Repository
+## Steps to Fork the Website Repository
 
 1. Navigate to our website's repository and click on the `Fork` button in the top right.
 
@@ -204,13 +202,13 @@ The belowmentioned steps will guide you in forking our website's repository to y
 
 Congratulations! You now have your own online copy of the repository. But what if you (1) want to edit your code offline, (2) don't have an internet connection or (3) want to make multiple changes to different files?
 
-## Cloning the Fork to Local Computer
+# Cloning the Fork to Local Computer
 
 GitHub's online code editor while useful has its limitations, therefore we need to obtain an offline copy of the repository for us to work on it with our installed code editors. However, this is not just a simple downloading of all files, we also want our local copy on our computers to be synchronised with our fork on GitHub. We can achieve this with cloning!
 
 Feel free to refer to the [GitHub Docs](https://docs.github.com/en/get-started/quickstart/fork-a-repo#cloning-your-forked-repository) for more information on cloning.
 
-### Steps to Clone the Fork
+## Steps to Clone the Fork
 
 1. Open up GitHub Desktop and log in to your account. You may wish to refer to `2:48` in the [first video we mentioned](https://youtu.be/8Dd7KRpKeaE?t=168) to guide you through set up.
 2. Go to `File` and click `Clone repository`.
@@ -221,7 +219,7 @@ Feel free to refer to the [GitHub Docs](https://docs.github.com/en/get-started/q
 
 ![Screenshot of choosing repository to clone](../assets/images/cloning-2.png)
 
-## Our Workflow
+# Our Workflow
 
 How you will eventually make a change on our website follows the [GitHub Flow](https://docs.github.com/en/get-started/quickstart/github-flow#following-github-flow). The steps will be elaborated in [Making-Edits](Making-Edits.md) but the gist is as follows:
 
